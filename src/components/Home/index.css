@@ -1,0 +1,110 @@
+.home-container{
+    background-color: #FBF9F6;
+    padding: 18px;
+    height: 100vh;
+}
+.sm-product-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.sm-product{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("https://res.cloudinary.com/dxvadraky/image/upload/v1756665407/background-sm_uk3eeb.png");
+    background-size: cover;
+}
+.sm-product-image{
+    width: 75%;
+}
+.sm-previous-image{
+    width: 25%;
+}
+.sm-next-image{
+    width: 25%;
+}
+
+@media screen and (min-width: 768px) {
+    .sm-product-container{
+        display: none;
+    }
+}
+.product-name{
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 26px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin: 0px;
+    margin-top: 10px;
+    margin-bottom: 4px;
+}
+.product-umf{
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 26px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin: 0px;
+    margin-bottom: 4px;
+}
+.product-umf-sup{
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 12px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.product-mgo{
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 26px;
+    line-height:26px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin: 0px;
+    margin-bottom: 4px;
+}
+
+.md-product-container{
+    display: none;
+}
+@media screen and (min-width: 768px) {
+    .product-main-container{
+        display: flex;
+        justify-content: space-between;
+        margin-top: 25px;
+    }
+    .product-container{
+        width: 42%;
+    }
+    .md-product-container{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .previous-image{
+        width: 10%;
+    }
+    .product{
+        background-image: url("https://res.cloudinary.com/dxvadraky/image/upload/v1756708032/background_brumy4.png");
+        background-size: cover;
+    }
+    .product-image{
+        width: 100%;
+    }
+    .next-image{
+        width: 10%;
+    }
+    .product-details-container{
+        width: 52%;
+    }
+}
